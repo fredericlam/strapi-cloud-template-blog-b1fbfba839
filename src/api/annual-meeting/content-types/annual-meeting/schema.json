@@ -15,17 +15,17 @@
     "title": {
       "type": "string"
     },
-    "Date_event": {
+    "date_event": {
       "type": "date"
     },
-    "Logo": {
+    "logo": {
       "type": "string"
     },
     "description": {
       "type": "text",
       "maxLength": 80
     },
-    "City": {
+    "city": {
       "type": "string"
     },
     "slug": {

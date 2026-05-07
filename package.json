@@ -12,9 +12,9 @@
     "strapi": "strapi"
   },
   "dependencies": {
-    "@strapi/plugin-cloud": "5.40.0",
-    "@strapi/plugin-users-permissions": "5.40.0",
-    "@strapi/strapi": "5.40.0",
+    "@strapi/plugin-cloud": "^5.45.0",
+    "@strapi/plugin-users-permissions": "^5.9.0",
+    "@strapi/strapi": "^5.45.0",
     "better-sqlite3": "11.10.0",
     "fs-extra": "^10.0.0",
     "mime-types": "^2.1.27",
@@ -23,7 +23,10 @@
     "react-router-dom": "^6.0.0",
     "styled-components": "^6.0.0"
   },
-  "devDependencies": {},
+  "overrides": {
+    "axios": "^1.16.0",
+    "postcss": "^8.5.14"
+  },
   "engines": {
     "node": ">=18.0.0 <=22.x.x",
     "npm": ">=6.0.0"
