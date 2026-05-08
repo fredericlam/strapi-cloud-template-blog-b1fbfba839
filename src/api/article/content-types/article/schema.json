@@ -46,7 +46,7 @@
       "inversedBy": "articles"
     },
     "content": {
-      "type": "blocks"
+      "type": "richtext"
     }
   }
 }
