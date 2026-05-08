@@ -15,6 +15,16 @@
     "name": {
       "type": "string"
     },
+    "Logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
     "slug": {
       "type": "uid"
     },
