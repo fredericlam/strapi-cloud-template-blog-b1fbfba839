@@ -54,6 +54,11 @@
     },
     "pub_date": {
       "type": "date"
+    },
+    "parent": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::page.page"
     }
   }
 }
