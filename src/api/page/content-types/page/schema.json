@@ -51,6 +51,9 @@
     },
     "content": {
       "type": "richtext"
+    },
+    "pub_date": {
+      "type": "date"
     }
   }
 }
